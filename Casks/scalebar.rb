@@ -1,6 +1,6 @@
 cask "scalebar" do
-  version "1.3.0"
-  sha256 "ba96a0dd1b0967b60b8d5de1906791425b5afbfe86e3b857654f56a052a00556"
+  version "1.4.0"
+  sha256 "b4b1938f9ce1c9a085be06942ce5a799e23d1e7b1c2e80a88cbda3d892a38c7d"
 
   url "https://github.com/javedh-dev/ScaleBar/releases/download/v#{version}/ScaleBar-#{version}.zip"
   name "ScaleBar"
